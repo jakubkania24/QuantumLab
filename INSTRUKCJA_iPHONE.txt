@@ -1,0 +1,26 @@
+QUANTUMLAB 2.0 — APLIKACJA NA KOMPUTER I iPHONE
+
+NOWOŚCI
+- Academy: dotychczasowy kurs lekcji i matematyki od podstaw.
+- Quantum Laboratory: interferencja dwóch szczelin, sfera Blocha, rozpad promieniotwórczy i dylatacja czasu.
+- Centrum egzaminacyjne: losowane testy z matematyki, fizyki klasycznej i mechaniki kwantowej; wyjaśnienia po zakończeniu.
+- Rozszerzony słownik pojęć i symboli.
+- Biblioteka z odnośnikami do OpenStax, Khan Academy, MIT OCW, NIST i CERN.
+- Statystyki, plan powtórek, eksport i import kopii JSON oraz eksport notatek Markdown.
+- AI Tutor pozostaje bezpiecznym trybem przekazywania kontekstu do ChatGPT: skopiuj prompt, otwórz ChatGPT, wklej odpowiedź z powrotem. Nie ma wbudowanego klucza API.
+
+INSTALACJA NA iPHONE
+1. Rozpakuj archiwum.
+2. Umieść cały folder QuantumLab_iPhone na hostingu statycznym HTTPS (np. GitHub Pages lub inny hosting statyczny). Zachowaj strukturę plików.
+3. Otwórz adres index.html w Safari.
+4. Wybierz Udostępnij → Dodaj do ekranu początkowego.
+5. Uruchom ikonę QuantumLab.
+
+KOMPUTER
+Otwórz QuantumLab.html w nowoczesnej przeglądarce. Nie wymaga Pythona ani bibliotek.
+
+DANE I PRYWATNOŚĆ
+Postęp, notatki i wyniki są przechowywane lokalnie w pamięci przeglądarki. Nie są automatycznie synchronizowane między urządzeniami. Używaj zakładki „Statystyki i kopie”, aby eksportować kopię JSON na jednym urządzeniu i importować ją na drugim. AI wymaga internetu.
+
+UWAGI EDUKACYJNE
+Symulacje są modelami dydaktycznymi z uproszczeniami opisanymi w aplikacji. Niektóre zaawansowane zagadnienia są wprowadzeniem, a nie pełnym kursem akademickim. Wartości i interpretacje zależą od jawnie podanych założeń modelu.
