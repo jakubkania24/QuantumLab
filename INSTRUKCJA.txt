@@ -1,0 +1,21 @@
+QUANTUMLAB 2.5 — AKTUALIZACJA / GITHUB PAGES
+
+1. Rozpakuj ZIP.
+2. Wgraj CAŁĄ zawartość folderu QuantumLab_iPhone_v7 do głównego katalogu repozytorium GitHub Pages, zastępując poprzednie pliki.
+3. Zachowaj folder icons oraz pliki manifest.webmanifest i sw.js.
+4. Zatwierdź zmiany (Commit changes).
+5. Otwórz stronę na komputerze lub w Safari. Jeżeli nadal wyświetla się poprzednia wersja, wykonaj twarde odświeżenie albo zamknij i ponownie uruchom PWA.
+
+ZMIANY 2.5:
+- Odpowiedź wybrana w teście jest od razu wyraźnie podświetlana i oznaczana jako „WYBRANO”.
+- Poprawność odpowiedzi jest ujawniana dopiero po zakończeniu całego testu.
+- Pasek testu pokazuje liczbę zaznaczonych odpowiedzi i postęp.
+- Nie można wysłać testu lekcji ani działu bez odpowiedzi na wszystkie 5 pytań.
+- Test lekcji składa się wyłącznie z pytań z konkretnej lekcji.
+- Test końcowy działu korzysta wyłącznie z lekcji należących do wybranego modułu; pokazuje źródłową lekcję przy każdym pytaniu.
+- Egzamin ogólny nie duplikuje pytań, gdy w wybranej kategorii jest ich mniej niż żądana liczba.
+- Naprawiono zapis historii egzaminów na świeżej instalacji.
+- Naprawiono działanie silni (!) i wyrażeń z pamięcią Ans w kalkulatorze naukowym.
+- Reset postępów czyści również historię egzaminów i listę powtórek.
+
+Dane, postęp i notatki nadal zapisują się lokalnie w przeglądarce. Nie dodano logowania ani synchronizacji w chmurze.
